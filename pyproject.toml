@@ -1,0 +1,20 @@
+[project]
+name = "stategraph-react-agent"
+version = "0.1.0"
+description = "LangGraph ReAct agent with thread memory, a circuit breaker and human approval for sensitive tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.3",
+    "langchain-core>=0.3",
+    "langchain-openai>=0.2",
+    "pydantic>=2.6",
+    "streamlit>=1.36",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
